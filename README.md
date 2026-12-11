@@ -4,6 +4,12 @@
 
 **How to use:** read each question, answer it out loud first, then click it to reveal the model answer and compare.
 
+## Company-specific questionnaires
+
+Deep-dive questionnaires tailored to each company's QA / SDET interview loop, products and values. A new company is added regularly.
+
+- [Amazon](companies/amazon.md) - QAE / SDET loop, Bar Raiser, Leadership Principles, Prime Day, Alexa and AWS test scenarios
+
 ## Contents
 
 - [How the interview loop works](#how-the-interview-loop-works)
