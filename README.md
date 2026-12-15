@@ -9,6 +9,7 @@
 Deep-dive questionnaires tailored to each company's QA / SDET interview loop, products and values. A new company is added regularly.
 
 - [Amazon](companies/amazon.md) - QAE / SDET loop, Bar Raiser, Leadership Principles, Prime Day, Alexa and AWS test scenarios
+- [Google](companies/google.md) - Test Engineer loop, hiring committee, test sizes, flaky tests, Maps, YouTube, Gmail and Gemini test scenarios
 
 ## Contents
 
