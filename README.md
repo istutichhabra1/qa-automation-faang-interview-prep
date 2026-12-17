@@ -12,6 +12,7 @@ Deep-dive questionnaires tailored to each company's QA / SDET interview loop, pr
 - [Google](companies/google.md) - Test Engineer loop, hiring committee, test sizes, flaky tests, Maps, YouTube, Gmail and Gemini test scenarios
 - [Meta](companies/meta.md) - QA Engineer / SWE Test loop, AI-enabled coding round, test selection, flakiness scoring, Instagram, WhatsApp, Feed and smart glasses test scenarios
 - [Apple](companies/apple.md) - SDET / QA loop, Swift and Java stacks, XCTest, accessibility, privacy, iCloud, App Store, Safari and Apple Watch test scenarios
+- [Netflix](companies/netflix.md) - SDET loop, culture memo, device matrix, adaptive streaming, chaos experiments, live events, downloads and ads test scenarios
 
 ## Contents
 
