@@ -13,6 +13,7 @@ Deep-dive questionnaires tailored to each company's QA / SDET interview loop, pr
 - [Meta](companies/meta.md) - QA Engineer / SWE Test loop, AI-enabled coding round, test selection, flakiness scoring, Instagram, WhatsApp, Feed and smart glasses test scenarios
 - [Apple](companies/apple.md) - SDET / QA loop, Swift and Java stacks, XCTest, accessibility, privacy, iCloud, App Store, Safari and Apple Watch test scenarios
 - [Netflix](companies/netflix.md) - SDET loop, culture memo, device matrix, adaptive streaming, chaos experiments, live events, downloads and ads test scenarios
+- [Microsoft](companies/microsoft.md) - Combined engineering and quality roles, problem solving, design, coding and testing, Playwright, Teams, Outlook, Excel, OneDrive, Azure, Windows Update and Copilot test scenarios
 
 ## Contents
 
