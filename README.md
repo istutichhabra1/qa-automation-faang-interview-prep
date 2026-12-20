@@ -14,6 +14,7 @@ Deep-dive questionnaires tailored to each company's QA / SDET interview loop, pr
 - [Apple](companies/apple.md) - SDET / QA loop, Swift and Java stacks, XCTest, accessibility, privacy, iCloud, App Store, Safari and Apple Watch test scenarios
 - [Netflix](companies/netflix.md) - SDET loop, culture memo, device matrix, adaptive streaming, chaos experiments, live events, downloads and ads test scenarios
 - [Microsoft](companies/microsoft.md) - Combined engineering and quality roles, problem solving, design, coding and testing, Playwright, Teams, Outlook, Excel, OneDrive, Azure, Windows Update and Copilot test scenarios
+- [Adobe](companies/adobe.md) - Quality Engineer / SDET loop, four company values, canvas and visual testing, Photoshop, Acrobat, Acrobat Sign, Firefly, Express, Creative Cloud and Experience Cloud test scenarios
 
 ## Contents
 
